@@ -2,21 +2,21 @@
 
   <!-- Pixelated Retro Typing Header -->
   <a href="https://github.com/LostxJayesh">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&pause=1000&color=55FF55&center=true&vcenter=true&width=700&height=50&lines=JAYESH+%2F%2F+LEVEL+99+GAMER+%26+DEV+%F0%9F%8E%AE;Digital+Creator+%E2%80%A2+Gamer+%E2%80%A2+Indie-Dev;Nope%2C+Toh+Aagaye+Aap+!+%F0%9F%92%8E;HTML5+%7C+CSS3+%7C+JavaScript+%7C+Python%E2%9A%A1" alt="Jayesh Gamer Typist Header" />
+    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&pause=1000&color=55FF55&center=true&vcenter=true&width=700&height=50&lines=JAYESH+%2F%2F+LEVEL+99+DEVELOPER;Digital+Creator+%E2%80%A2+Gamer+%E2%80%A2+Indie-Dev;Nope%2C+Toh+Aagaye+Aap+!;HTML5+%7C+CSS3+%7C+JavaScript+%7C+Python" alt="Jayesh Gamer Typist Header" />
   </a>
 
   <br />
 
   <!-- Subtitle Badge Banner -->
   <p align="center">
-    <img src="https://img.shields.io/badge/PLAYER-JAYESH-55FF55?style=for-the-badge&logo=minecraft&logoColor=black" alt="Player Jayesh" />
-    <img src="https://img.shields.io/badge/CLASS-DIGITAL_CREATOR-FF5555?style=for-the-badge&logo=retropie&logoColor=white" alt="Class" />
-    <img src="https://img.shields.io/badge/SPECS-HTML_CSS_JS_PYTHON-55FFFF?style=for-the-badge&logo=codeforces&logoColor=black" alt="Specs" />
+    <img src="https://img.shields.io/badge/PLAYER-JAYESH-55FF55?style=for-the-badge&logo=github&logoColor=black" alt="Player Jayesh" />
+    <img src="https://img.shields.io/badge/CLASS-DIGITAL_CREATOR-FF5555?style=for-the-badge&logo=codeforces&logoColor=white" alt="Class" />
+    <img src="https://img.shields.io/badge/SPECS-HTML_CSS_JS_PYTHON-55FFFF?style=for-the-badge&logo=javascript&logoColor=black" alt="Specs" />
   </p>
 
   <!-- Player HUD / Status Bar -->
   ```text
-  [ ❤️ HP: 100/100 ] [ 🍗 HUNGER: 20/20 ] [ ☕ COFFEE: MAX ] [ 💎 EXP: LEVEL 99 ]
+  [ HP: 100/100 ] [ HUNGER: 20/20 ] [ COFFEE: MAX ] [ EXP: LEVEL 99 ]
   [🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩] 100% CODING ENERGY
   ```
 
@@ -24,50 +24,50 @@
 
 ---
 
-### 🗡️ CHARACTER PROFILE // QUEST LOG
+### <img src="https://api.iconify.design/lucide:terminal.svg?color=%2355ff55" width="20" height="20" align="center" /> CHARACTER PROFILE // QUEST LOG
 
 ```yaml
 Player_Card:
   Name: "Jayesh"
   Handle: "@LostxJayesh"
-  Class: "Digital Creator • Gamer • Indie-Dev 🎮"
+  Class: "Digital Creator • Gamer • Indie-Dev"
   Primary_Weapons: ["HTML5", "CSS3", "JavaScript", "Python"]
   Secondary_Equip: ["Git", "VS Code", "Terminal", "Redstone Logic"]
-  Location: "Mein 🏠 Mein Rehta hu!"
+  Location: "Mein Mein Rehta hu!"
   Current_Focus: "kya Focus Jaruri hein !!"
-  Fun_Fact: "Mein ek ☕ addicted hu!"
+  Fun_Fact: "Mein ek coffee addicted hu!"
   Greeting: "Nope, Toh Aagaye Aap !"
 ```
 
-* ⛏️ **Mining Code**: Crafting modern web applications, interactive UIs & Python scripts block by block.
-* 🐍 **Python Enchanter**: Automating tasks, handling algorithms, backend logic & gaming scripts.
-* 🌐 **Web Architect**: Building sleek, responsive HTML5/CSS3 layouts powered by dynamic JavaScript.
-* 🎮 **Gamer at Heart**: Massive gaming & Minecraft fan! Love building custom worlds, Redstone logic & retro vibes.
-* 📺 **Content & Community**: 800+ Subscribers & 300k+ total views!
+* <img src="https://api.iconify.design/lucide:code-2.svg?color=%2355ff55" width="16" height="16" /> **Mining Code**: Crafting modern web applications, interactive UIs & Python scripts block by block.
+* <img src="https://api.iconify.design/simple-icons:python.svg?color=%233776ab" width="16" height="16" /> **Python Enchanter**: Automating tasks, handling algorithms, backend logic & gaming scripts.
+* <img src="https://api.iconify.design/lucide:layout.svg?color=%2355ffff" width="16" height="16" /> **Web Architect**: Building sleek, responsive HTML5/CSS3 layouts powered by dynamic JavaScript.
+* <img src="https://api.iconify.design/lucide:gamepad-2.svg?color=%23ff5555" width="16" height="16" /> **Gamer at Heart**: Massive gaming & Minecraft fan! Love building custom worlds, Redstone logic & retro vibes.
+* <img src="https://api.iconify.design/lucide:tv.svg?color=%23ffaa00" width="16" height="16" /> **Content & Community**: 800+ Subscribers & 300k+ total views!
 
 ---
 
-### 🏆 ACHIEVEMENTS UNLOCKED
+### <img src="https://api.iconify.design/lucide:trophy.svg?color=%23ffaa00" width="20" height="20" align="center" /> ACHIEVEMENTS UNLOCKED
 
 <div align="center">
 
 | Achievement Trophy | Quest Requirement | Status |
 | :--- | :--- | :---: |
-| ⛏️ **[Master Crafter]** | Crafted responsive web layouts with HTML5 & CSS3 | `[UNLOCKED 🔓]` |
-| ⚡ **[Redstone Engineer]** | Mastered Python logic, algorithms & automation scripts | `[UNLOCKED 🔓]` |
-| 🔮 **[Web Sorcerer]** | Built interactive applications & retro CRT themes | `[UNLOCKED 🔓]` |
-| 🛡️ **[Git Guardian]** | Pushed commits & leveled up open-source skills on GitHub | `[UNLOCKED 🔓]` |
-| 📺 **[Broadcast Master]** | Reached 800+ subscribers & 300k+ channel views | `[UNLOCKED 🔓]` |
+| <img src="https://api.iconify.design/lucide:layout.svg?color=%2355ff55" width="16" height="16" /> **[Master Crafter]** | Crafted responsive web layouts with HTML5 & CSS3 | `[UNLOCKED 🔓]` |
+| <img src="https://api.iconify.design/lucide:zap.svg?color=%23ffaa00" width="16" height="16" /> **[Redstone Engineer]** | Mastered Python logic, algorithms & automation scripts | `[UNLOCKED 🔓]` |
+| <img src="https://api.iconify.design/lucide:sparkles.svg?color=%2355ffff" width="16" height="16" /> **[Web Sorcerer]** | Built interactive applications & retro CRT themes | `[UNLOCKED 🔓]` |
+| <img src="https://api.iconify.design/lucide:shield-check.svg?color=%23ff5555" width="16" height="16" /> **[Git Guardian]** | Pushed commits & leveled up open-source skills on GitHub | `[UNLOCKED 🔓]` |
+| <img src="https://api.iconify.design/lucide:radio.svg?color=%23ffaa00" width="16" height="16" /> **[Broadcast Master]** | Reached 800+ subscribers & 300k+ channel views | `[UNLOCKED 🔓]` |
 
 </div>
 
 ---
 
-### 💎 TECH INVENTORY // CRAFTING TABLE
+### <img src="https://api.iconify.design/lucide:cpu.svg?color=%2355ffff" width="20" height="20" align="center" /> TECH INVENTORY // CRAFTING TABLE
 
 <div align="center">
 
-#### 🛠️ Core Weapons & Magic (Languages)
+#### <img src="https://api.iconify.design/lucide:code.svg?color=%2355ff55" width="16" height="16" /> Core Weapons & Magic (Languages)
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
@@ -75,7 +75,7 @@ Player_Card:
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 </p>
 
-#### 🧰 Developer Armor & Gear
+#### <img src="https://api.iconify.design/lucide:wrench.svg?color=%23ffaa00" width="16" height="16" /> Developer Armor & Gear
 <p>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -84,19 +84,11 @@ Player_Card:
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
 </p>
 
-#### 🎮 Gaming & Guild Hubs
-<p>
-  <img src="https://img.shields.io/badge/Minecraft-62B47A?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft" />
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  <img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" />
-  <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" />
-</p>
-
 </div>
 
 ---
 
-### 📊 PLAYER ANALYTICS & STATS
+### <img src="https://api.iconify.design/lucide:bar-chart-3.svg?color=%2355ff55" width="20" height="20" align="center" /> PLAYER ANALYTICS & STATS
 
 <div align="center">
 
@@ -121,7 +113,7 @@ Player_Card:
 
 ---
 
-### 🐍 CONTRIBUTION SNAKE EATING COMMIT BLOCKS
+### <img src="https://api.iconify.design/lucide:activity.svg?color=%2355ff55" width="20" height="20" align="center" /> CONTRIBUTION SNAKE EATING COMMIT BLOCKS
 
 <div align="center">
 
@@ -138,7 +130,7 @@ Player_Card:
 
 ---
 
-### 📡 MULTIPLAYER HUB // CONNECT WITH ME
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%2355ff55" width="20" height="20" align="center" /> MULTIPLAYER HUB // CONNECT WITH ME
 
 <div align="center">
 
@@ -167,13 +159,13 @@ Player_Card:
 
 <br /><br />
 
-<!-- Minecraft Diamond Quote & Visitor Count -->
+<!-- Visitor Counter -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=LostxJayesh&color=55FF55&style=for-the-badge&label=WORLD+VISITORS" alt="Visitor Counter" />
 </p>
 
 ```text
-"Never dig straight down... unless you're writing Python & JS code!" ⛏️💎
+"Never dig straight down... unless you're writing Python & JS code!"
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0f141d&height=120&section=footer"/>
